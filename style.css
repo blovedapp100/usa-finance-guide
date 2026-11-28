@@ -52,10 +52,13 @@ nav.main a.apply-btn:hover{background:var(--teal-dark);color:#fff}
 .trust .wrap{display:flex;gap:8px 28px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
 .trust span{font-size:14px;font-weight:600;color:var(--teal-dark)}
 .trust b{color:var(--teal)}
-/* Ad slot (placeholder — Adsterra code goes here) */
+/* Ad slot — real Adsterra code inside */
 .ad-slot{border:1px dashed #9fb3c4;background:#eef3f7;color:#5b6b7a;text-align:center;
   border-radius:8px;padding:14px 10px;font-size:13px;margin:18px 0}
 .ad-slot b{color:#33475b}
+/* Responsive banner: 728x90 on PC, 320x50 on mobile */
+.ad-mobile{display:none}
+@media(max-width:767px){.ad-desktop{display:none}.ad-mobile{display:block}}
 /* Sections */
 section{padding:8px 0 4px}
 h2.sec{font-size:22px;margin:22px 0 4px;color:var(--navy)}
